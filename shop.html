@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Shopping Website</title>
+  <style>
+    body {
+      background-repeat: no-repeat;
+      background-image: url("https://png.pngtree.com/thumb_back/fh260/back_our/20190619/ourmid/pngtree-shopping-mall-supermarket-selection-merchandise-poster-background-material-image_133225.jpg");
+      background-size: cover;
+      margin: 0;
+      padding: 0;
+      overflow-y: scroll;
+      overflow-x: hidden;
+    }
+
+    .navbar {
+      background-color: #333;
+      color: white;
+      padding: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand-logo img {
+      height: 50px;
+    }
+
+    .search {
+      display: flex;
+      align-items: center;
+    }
+
+    .search-box {
+      border: 1px solid #ccc;
+      border-radius: 20px;
+      padding: 8px 15px;
+      margin-right: 10px;
+      font-size: 16px;
+      width: 300px;
+    }
+
+    .search-btn {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      padding: 8px 20px;
+      font-size: 16px;
+    }
+
+    .nav-items {
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-items img {
+      height: 30px;
+      margin-right: 10px;
+    }
+
+    .category-section {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      margin: 20px 0;
+    }
+
+    .category {
+      flex-basis: calc(25% - 20px);
+      margin-bottom: 20px;
+      padding: 20px;
+      background-color: #f9f9f9;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .category a {
+      color: #333;
+      font-weight: bold;
+      text-decoration: none;
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    .category img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    footer {
+      background-color: #333;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+<nav class="navbar">
+  <div class="brand-logo">
+    <img src="https://tse4.mm.bing.net/th?id=OIP.jmsqmaEjRnU2YlB25nnrHgHaFj&pid=Api&P=0&h=180" alt="My Logo">
+  </div>
+  <div class="search">
+    <input type="text" class="search-box" placeholder="Search brand, product">
+    <button class="search-btn">Search</button>
+  </div>
+  <div class="nav-items">
+    <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/3081/3081840.png" alt="Cart"></a>
+    <a href="#"><img src="https://static-00.iconduck.com/assets.00/user-icon-1024x1024-dtzturco.png" alt="User"></a>
+  </div>
+</nav>
+
+<div class="category-section">
+  <div class="category">
+    <a href="#">Women</a>
+    <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRdBlM81UeAIppiflVPbnQFhh9OXGHLuIC2Zng5Uwpk237YTGSK3h1V5Gf1xNILcbznHrKjrNoFKJbXaOqe1BmhnA-kUTsuJqbNyeYVuESFYZ4zUWGN0qWk">
+  </div>
+  <div class="category">
+    <a href="#">Men</a>
+    <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRuNgrANQ8LLU7Xp4z2hHJ6OFyKs-i3B5vrkfGoiIs-h0sR4gW0QMvNmE3FOeu4GvJZmWDRq4zh63xoNdgJcGLiiYUZW5ktFJUAXs687uR0S2Bk9a38e7Ro3A">
+  </div>
+  <div class="category">
+    <a href="#">Kids</a>
+    <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSxfKSa7zttVyWVfp7TQAFKsOyXgtRPdBYMcjaxIdzozNZXyeYf5CDY0ipxgsU67ZH21rV7HFZvkoxpkcITj2WTQLZMiKceZ_aeQrB8CEe_DqVCTRJx28-np9NQjdqw4rmikVF-j-Q&usqp=CAc">
+  </div>
+  <div class="category">
+    <a href="#">Accessories</a>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTj2U2C5trioOnWvLtfP8ziVZlL11H0BE8_g&s">
+  </div>
+</div>
+
+<footer>
+  <h5>Get to Know Us</h5>
+  About Us<br>
+  Careers<br>
+  Press Releases
+</footer>
+
+</body>
+</html>
